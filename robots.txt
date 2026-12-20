@@ -1,0 +1,2 @@
+# C1-10P's public character card
+Sitemap: https://matthewdeanmartin.github.io/c1_10p/sitemap.xml
