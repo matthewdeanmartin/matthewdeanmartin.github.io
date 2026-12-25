@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap><loc>https://matthewdeanmartin.github.io/sitemap-projects.xml</loc></sitemap>
+  <sitemap><loc>https://matthewdeanmartin.github.io/ai_fish_tank/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/bash2yaml/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/beepslang/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/bitrab/sitemap.xml</loc></sitemap>
@@ -14,6 +15,7 @@
   <sitemap><loc>https://matthewdeanmartin.github.io/cli_tool_audit/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/dashc/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/dedlin/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://matthewdeanmartin.github.io/disemoji/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/do_i_need_to_upgrade/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/dont_be_lazy/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/examexam/sitemap.xml</loc></sitemap>
@@ -25,6 +27,7 @@
   <sitemap><loc>https://matthewdeanmartin.github.io/jiggle_version/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/keepachangelog-manager/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/keynest/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://matthewdeanmartin.github.io/mainframer/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/markmodule/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/markpickle/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/mastodon-finder/sitemap.xml</loc></sitemap>
@@ -35,7 +38,9 @@
   <sitemap><loc>https://matthewdeanmartin.github.io/old_mastodon/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/openmock/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/pathkeeper/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://matthewdeanmartin.github.io/pathlib_gui/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/pip_ui/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://matthewdeanmartin.github.io/pyanide/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/pycodetags/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/pydoc_fork/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/pypi_librarian/sitemap.xml</loc></sitemap>
@@ -43,6 +48,7 @@
   <sitemap><loc>https://matthewdeanmartin.github.io/python_for_the_win/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/random_names/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/raypack/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://matthewdeanmartin.github.io/recython/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/resume/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/rmarc/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/skip_trace/sitemap.xml</loc></sitemap>
@@ -50,6 +56,7 @@
   <sitemap><loc>https://matthewdeanmartin.github.io/spudcode/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/termcolor/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/terminaltables3/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://matthewdeanmartin.github.io/tkstatistics/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/totalhelp/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/troml_dev_status/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://matthewdeanmartin.github.io/tuochat/sitemap.xml</loc></sitemap>
