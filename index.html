@@ -24,8 +24,7 @@
   <!-- rel="me" must be RECIPROCAL to authenticate: the linked profile has to
        link back to this exact URL. One direction alone proves nothing.
 
-       GitHub: reciprocal (its Website field is https://…github.io/mistersql/ —
-       see the note below), so this is the pair IndieAuth can use.
+       GitHub: the profile Website field links to this homepage.
 
        Mastodon: NOT reciprocal as of 2026-08-07. That profile's verified links
        are youtube / blog.wakayos.com / github / pypi — none point here. The tag
@@ -36,8 +35,7 @@
   <link rel="me" href="https://mastodon.social/@mistersql" />
 
   <!-- Webmention endpoint for this domain. webmention.io keys on the domain,
-       so the root page is where it belongs; project sites under this domain
-       (e.g. /mistersql/) advertise their own in their own <head>. -->
+       so the root page is where it belongs. -->
   <link rel="webmention" href="https://webmention.io/matthewdeanmartin.github.io/webmention" />
   <link rel="pingback" href="https://webmention.io/matthewdeanmartin.github.io/xmlrpc" />
 
@@ -125,7 +123,7 @@
       </a>
     </p>
     <p>
-      <a href="https://matthewdeanmartin.github.io/mistersql/">Mistersql blog →</a>
+      <a href="https://mistersql.wakayos.com/">Mistersql blog →</a>
     </p>
     <p class="small">
       JavaScript disabled or blocked? The page will refresh in ~5 seconds.
